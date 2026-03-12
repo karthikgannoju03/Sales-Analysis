@@ -1,0 +1,6 @@
+order_id,customer_id,product_name,category,quantity,total_amount,order_date
+1,101,Laptop,Electronics,1,800,2024-01-10
+2,102,T-Shirt,Clothing,2,40,2024-01-15
+3,101,Headphones,Electronics,1,120,2024-02-05
+4,103,Book,Books,3,60,2024-02-20
+5,104,Shoes,Clothing,1,90,2024-03-12
